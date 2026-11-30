@@ -74,3 +74,27 @@ function ise_child_editor_palette() {
 	) );
 }
 add_action( 'after_setup_theme', 'ise_child_editor_palette' );
+
+/**
+ * Open Graph / Twitter Card tags for the homepage, for LinkedIn/social
+ * previews. No SEO plugin (Yoast/Rank Math/AIOSEO) is installed, so these
+ * are emitted directly from the child theme rather than via a plugin.
+ */
+function ise_child_social_preview_tags() {
+	if ( ! is_front_page() ) {
+		return;
+	}
+
+	$title       = 'Immersive Software Engineering | University of Limerick';
+	$description = 'A four-year integrated BSc/MSc where students learn by doing, in studios and paid industry residencies.';
+	$image       = 'https://software-engineering.ie/wp-content/uploads/2026/11/ise-og-image.jpg';
+	$url         = 'https://software-engineering.ie/';
+
+	printf( '<meta property="og:title" content="%s" />' . "\n", esc_attr( $title ) );
+	printf( '<meta property="og:description" content="%s" />' . "\n", esc_attr( $description ) );
+	printf( '<meta property="og:image" content="%s" />' . "\n", esc_url( $image ) );
+	printf( '<meta property="og:url" content="%s" />' . "\n", esc_url( $url ) );
+	printf( '<meta property="og:type" content="website" />' . "\n" );
+	printf( '<meta name="twitter:card" content="summary_large_image" />' . "\n" );
+}
+add_action( 'wp_head', 'ise_child_social_preview_tags', 1 );
