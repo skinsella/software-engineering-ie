@@ -98,3 +98,11 @@ function ise_child_social_preview_tags() {
 	printf( '<meta name="twitter:card" content="summary_large_image" />' . "\n" );
 }
 add_action( 'wp_head', 'ise_child_social_preview_tags', 1 );
+
+/**
+ * Google Search Console site ownership verification (HTML tag method).
+ */
+function ise_child_search_console_verification() {
+	echo '<meta name="google-site-verification" content="E122RXrcGtihAvNIImD7Ce2CvEf7M0xa_RIfND1WDVI" />' . "\n";
+}
+add_action( 'wp_head', 'ise_child_search_console_verification', 1 );
