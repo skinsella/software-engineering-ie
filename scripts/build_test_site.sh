@@ -100,13 +100,18 @@ HTACCESS
 fi
 
 echo "-> ensuring custom redirects block in .htaccess (idempotent)"
-# UL's own course page links to this old slug and can't be changed on their
-# end; redirect it to the current entrance-submission page. Lives outside
-# WordPress's own BEGIN/END markers so `wp rewrite flush` never touches it.
+# The entrance-submission content now lives on UL's own site. Redirect both the
+# old UL-linked slug and the retired /entrance-submission/ page to UL's course
+# page. Lives outside WordPress's own BEGIN/END markers so `wp rewrite flush`
+# never touches it.
+# NOTE: this block is only written when absent. On a site that already has an
+# older "# BEGIN custom redirects" block, update or remove it by hand so these
+# targets take effect.
 if ! grep -q '# BEGIN custom redirects' "$DOCROOT/.htaccess"; then
   REDIRECTS=$(cat <<'HTACCESS'
 # BEGIN custom redirects
-RedirectMatch 301 ^/about-the-ise-entrance-submission/?$ https://software-engineering.ie/entrance-submission/
+RedirectMatch 301 ^/about-the-ise-entrance-submission/?$ https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc
+RedirectMatch 301 ^/entrance-submission/?$ https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc
 # END custom redirects
 
 HTACCESS

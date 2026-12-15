@@ -128,7 +128,7 @@ _facts = [
   ("Award","LM173 BSc and LK315 MSc in Immersive Software Engineering."),
   ("Duration","Four years, an integrated BSc/MSc at level 9 on the NFQ, with an exit opportunity after Year 3 with a BSc (Hons) at level 8."),
   ("Subject area","Engineering and Science."),
-  ("CAO points","Entry in 2025 required 651 points. Points combine the Leaving Certificate (up to 625) with the Entrance Submission (up to 200)."),
+  ("CAO points","Entry points are set each year. See the University of Limerick course page for current CAO points and entry requirements."),
   ("Leaving Certificate","A Leaving Certificate, or an approved equivalent, with at least two H5 grades and four O6 grades, or four H7 grades."),
   ("Subjects","A minimum grade H4 in Mathematics, plus Irish or another language, and English. Contact UL admissions for full details."),
   ("Course fees","ISE fees are the same as for any other BSc in the UL Faculty of Science and Engineering."),
@@ -141,18 +141,6 @@ course_facts = sec(f'''
   <div style="max-width:54ch;margin-bottom:2rem;"><p class="ise-eyebrow">What you need to know</p><h2>Entry and key facts</h2></div>
   <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;">{_facts_html}</div>
 </div>''', "ise-band")
-
-course_entry = sec(f'''
-<div class="ise-container">
-  <div style="max-width:54ch;margin-bottom:2rem;"><p class="ise-eyebrow">Applying</p><h2>Entrance submission and routes in</h2></div>
-  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem;">
-    {S.card("Entrance submission","Applicants submit either Route A or Route B. You may also be invited to an interview to discuss your submission.")}
-    {S.card("Special Mathematics Examination","A Special Mathematics Examination is offered at UL after the Leaving Certificate results if you did not meet the Mathematics requirement.")}
-    {S.card("Mature students","Applications from mature students are welcome, through the CAO. See UL's Mature Student Guide and the Mature Student Office.")}
-    {S.card("International applicants","Details for international applicants are available through the University of Limerick International Students pages.")}
-  </div>
-  <div style="margin-top:1.75rem;"><a class="ise-btn ise-btn--ghost" href="/entrance-submission">Entrance submission details →</a></div>
-</div>''')
 
 course_teach = sec(f'''
 <div class="ise-container">
@@ -175,7 +163,7 @@ course_split = S.split("course-teach.jpg", "Inside ISE",
   "<p class=\"ise-lead\">Studios, whiteboards and real projects, students work through problems together, closer to an engineering floor than a classroom.</p>")
 
 S.assemble(104, "Course", "course",
-  [course_hero, course_intro, course_struct, course_curriculum, course_facts, course_entry, course_split, course_teach, course_cta],
+  [course_hero, course_intro, course_struct, course_curriculum, course_facts, course_split, course_teach, course_cta],
   menu_order=3)
 
 # ============================== WHY ISE (105) ==============================
