@@ -35,7 +35,7 @@ nav = '''
     <a href="/companies" style="text-decoration:none;">Companies</a>
     <a href="/schools" style="text-decoration:none;">Schools</a>
     <a href="/about" style="text-decoration:none;">About</a>
-    <a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener" style="padding:.55rem 1.05rem;background:var(--ul-green-modern);color:#04231a;">Apply · LM173</a>
+    <a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener" style="padding:.55rem 1.05rem;background:var(--ul-green-modern);color:#04231a;">Apply · CAO LM173</a>
   </nav>
 </div>'''
 
@@ -46,7 +46,7 @@ hero = '''
   <h1 style="color:#fff;font-size:var(--fs-hero);margin:.6rem 0 1.25rem;max-width:17ch;">Learn by building. Work with the best.</h1>
   <p style="font-size:var(--fs-lead);color:#e7f2ec;max-width:60ch;">A four-year integrated MSc, with the option to exit after three years with a BSc, where you learn by doing and spend half your degree in paid residencies with leading software companies.</p>
   <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-top:2rem;">
-    <a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply now · CAO LM173</a>
+    <a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a>
     <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="https://outlook.office365.com/owa/calendar/ISERPCallBookingPage@ulcampus.onmicrosoft.com/bookings/" target="_blank" rel="noopener">Book a call</a>
   </div>
 </div>'''
@@ -116,7 +116,7 @@ cta = '''
   <h2 style="color:#fff;">Applications for 2027 are open</h2>
   <p style="color:#e7f2ec;font-size:var(--fs-lead);">Apply through the CAO with code LM173, or talk to our team about residencies and partnerships.</p>
   <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:1.5rem;">
-    <a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a>
+    <a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a>
     <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="/become-a-partner">Become a partner</a>
   </div>
 </div>'''
@@ -154,7 +154,7 @@ sections = [
   section(band(nav, "ise-nav", pad=False)),
   section(band(hero, "ise-hero").replace('class="ise-hero" style="', 'class="ise-hero" style="background:#0a3f2c url(/wp-content/themes/hello-elementor-child/assets/photos/home-hero.jpg) center/cover no-repeat;')),
   section(band(prop, "ise-band")),
-  section(band(two_paths, "")),
+  section(band(two_paths, "").replace("padding-block:var(--section-y);", "padding-block:var(--section-y) 0;")),
   section(band(students, "")),
   section(band(companies, "ise-band--heritage")),
   section(band(how, "ise-band")),

@@ -64,7 +64,7 @@ where = section(S.band(f'''
 
 cta = section(S.cta("Think you could be one of them?",
   "Applications for 2027 are open through the CAO with code LM173.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="/companies">Talk to us</a>'))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="/companies">Talk to us</a>'))
 
 cohort = S.portrait_cards("Meet the cohort", "Real students, real projects",
   [("cohort-1.jpg", "Build from day one", "Studio to residency"),

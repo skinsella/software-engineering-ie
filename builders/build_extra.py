@@ -39,7 +39,7 @@ edi_body=sec(f'''
   <p class="ise-lead" style="margin-top:1.75rem;max-width:62ch;">Scholarships are awarded to help talented students from under-represented backgrounds join ISE. Eligibility and application details are confirmed each year, ask us if you think you may be eligible.</p>
 </div>''', "ise-band")
 edi_cta=section(S.cta("Apply for ISE","Add CAO code LM173 to your application, and talk to us about EDI support.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> '+CALL))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> '+CALL))
 S.assemble(110,"EDI Scholarships","edi-scholarships",[edi_hero,edi_body,edi_cta],menu_order=11)
 
 # ===================== SCHOOLS (111) =====================

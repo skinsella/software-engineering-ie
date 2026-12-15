@@ -37,6 +37,18 @@ what = section(S.band(f'''
   </div>
 </div>'''))
 
+rhythm = section(S.band(f'''
+<div class="ise-container">
+  <div style="max-width:58ch;margin-bottom:1.75rem;">
+    <p class="ise-eyebrow">How the year works</p>
+    <h2>Two proposal calls a year</h2>
+    <p class="ise-lead">Residencies run on a predictable cycle. Proposal calls open twice a year, so you can plan when to host a resident and for how long.</p>
+  </div>
+  <figure style="margin:0;">
+    <img src="{S.ASSET}/infographics/residency-proposal-calls.jpg" alt="Residency proposal calendar: calls for proposals open twice a year, with residencies running across the year from 10 to 25 weeks." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.08);box-shadow:0 6px 24px rgba(0,0,0,.06);">
+  </figure>
+</div>'''))
+
 why = section(S.band(f'''
 <div class="ise-container">
   <div style="max-width:54ch;margin-bottom:2.25rem;">
@@ -77,4 +89,4 @@ cta = section(S.cta("Become a residency partner",
   "Tell us about your engineering team and we'll find the right residency fit.",
   '<a class="ise-btn ise-btn--on-dark" href="https://outlook.office365.com/owa/calendar/ISERPCallBookingPage@ulcampus.onmicrosoft.com/bookings/" target="_blank" rel="noopener">Book a call with our team</a>'))
 
-S.assemble(102, "Companies", "companies", [hero, wall, what, why, voices, cta], menu_order=2)
+S.assemble(102, "Companies", "companies", [hero, wall, what, why, rhythm, voices, cta], menu_order=2)

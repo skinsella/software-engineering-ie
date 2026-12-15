@@ -7,7 +7,7 @@ CALL = '<a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="https://outlook
 def sec(inner, klass=""): return section(S.band(inner, klass))
 
 # ============================== APPLY (103) ==============================
-apply_hero = S.hero("Apply", "Apply to ISE · CAO&nbsp;LM173",
+apply_hero = S.hero("Apply", "Apply · CAO LM173",
   "Applications for 2027 entry are made through the CAO. Here is what you need to know to join the next cohort.",
   '<a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" rel="noopener">Apply on CAO</a> ' + CALL,
   max_title="16ch")
@@ -123,6 +123,14 @@ course_curriculum = sec(f'''
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;align-items:start;">{_curr_cards}</div>
 </div>''')
 
+course_timeline = sec(f'''
+<div class="ise-container">
+  <div style="max-width:54ch;margin-bottom:1.75rem;"><p class="ise-eyebrow">At a glance</p><h2>The four-year timeline</h2></div>
+  <figure style="margin:0;">
+    <img src="{S.ASSET}/infographics/ise-timeline.jpg" alt="ISE timeline: four years across three semesters each, showing taught modules and the five residencies in June, September and January." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.08);box-shadow:0 6px 24px rgba(0,0,0,.06);">
+  </figure>
+</div>''')
+
 # ---- entry + key facts (from the live course page) ----
 _facts = [
   ("Award","LM173 BSc and LK315 MSc in Immersive Software Engineering."),
@@ -167,13 +175,13 @@ course_teach = sec(f'''
   </div>
 </div>''', "ise-band")
 course_cta = section(S.cta("Apply for 2027","Add CAO code LM173 to your application.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> ' + CALL))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> ' + CALL))
 course_split = S.split("course-teach.jpg", "Inside ISE",
   "Where the learning happens",
   "<p class=\"ise-lead\">Studios, whiteboards and real projects, students work through problems together, closer to an engineering floor than a classroom.</p>")
 
 S.assemble(104, "Course", "course",
-  [course_hero, course_intro, course_struct, course_curriculum, course_facts, course_routes, course_split, course_teach, course_cta],
+  [course_hero, course_intro, course_struct, course_curriculum, course_timeline, course_facts, course_routes, course_split, course_teach, course_cta],
   menu_order=3)
 
 # ============================== WHY ISE (105) ==============================
@@ -191,7 +199,7 @@ why_cards = sec(f'''
   </div>
 </div>''', "ise-band")
 why_cta = section(S.cta("See if ISE is for you","Applications for 2027 are open through the CAO with code LM173.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> ' + CALL))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> ' + CALL))
 why_split = S.split("why-feature.jpg", "In practice",
   "You build from week one",
   "<p class=\"ise-lead\">Real projects in small teams from the first weeks, the fastest way to become a genuinely capable software engineer.</p>",
@@ -272,7 +280,7 @@ about_follow = sec('''
 </div>''')
 
 about_cta = section(S.cta("Join the next cohort","Applications for 2027 are open through the CAO with code LM173.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> ' + CALL))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> ' + CALL))
 S.assemble(106, "About", "about",
   [about_hero, about_why, about_industry, about_story, about_scale, about_quote, about_follow, about_cta],
   menu_order=6)
@@ -315,7 +323,7 @@ careers_wall = sec(f'''
   {S.partner_wall()}
 </div>''', "ise-band--heritage")
 careers_cta = section(S.cta("Start your ISE journey","Applications for 2027 are open through the CAO with code LM173.",
-  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · LM173</a> ' + CALL))
+  '<a class="ise-btn ise-btn--on-dark" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener">Apply · CAO LM173</a> ' + CALL))
 S.assemble(108, "Careers", "careers", [careers_hero, careers_out, careers_wall, careers_cta], menu_order=7)
 
 print("secondary pages built: apply, course, why-ise, about, faq, careers")
