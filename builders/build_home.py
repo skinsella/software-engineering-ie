@@ -138,7 +138,7 @@ two_paths = '''
       <p class="ise-eyebrow">Future students</p>
       <h3>Join the next cohort</h3>
       <p>Learn by doing, get paid to work with leading companies, and graduate with a master\'s in four years.</p>
-      <div class="row"><a class="ise-btn ise-btn--primary" href="/students">Explore the programme →</a><a href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener" style="font-weight:600;">or apply now · LM173</a></div>
+      <div class="row"><a class="ise-btn ise-btn--primary" href="/students">Explore the programme →</a><a href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener" style="font-weight:600;">or apply now · CAO LM173</a></div>
     </div>
     <div class="ise-path ise-path--dark">
       <p class="ise-eyebrow">Companies &amp; partners</p>

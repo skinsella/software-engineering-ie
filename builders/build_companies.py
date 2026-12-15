@@ -47,7 +47,7 @@ rhythm = section(S.band(f'''
   <figure style="margin:0;">
     <img src="{S.ASSET}/infographics/residency-proposal-calls.jpg" alt="Residency proposal calendar: calls for proposals open twice a year, with residencies running across the year from 10 to 25 weeks." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.08);box-shadow:0 6px 24px rgba(0,0,0,.06);">
   </figure>
-</div>'''))
+</div>''').replace("padding-block:var(--section-y);", "padding-block:clamp(1.5rem,3vw,2.5rem);"))
 
 why = section(S.band(f'''
 <div class="ise-container">

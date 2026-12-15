@@ -123,13 +123,13 @@ course_curriculum = sec(f'''
   <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;align-items:start;">{_curr_cards}</div>
 </div>''')
 
-course_timeline = sec(f'''
+course_timeline = section(S.band(f'''
 <div class="ise-container">
   <div style="max-width:54ch;margin-bottom:1.75rem;"><p class="ise-eyebrow">At a glance</p><h2>The four-year timeline</h2></div>
   <figure style="margin:0;">
     <img src="{S.ASSET}/infographics/ise-timeline.jpg" alt="ISE timeline: four years across three semesters each, showing taught modules and the five residencies in June, September and January." loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:14px;border:1px solid rgba(0,0,0,.08);box-shadow:0 6px 24px rgba(0,0,0,.06);">
   </figure>
-</div>''')
+</div>''').replace("padding-block:var(--section-y);", "padding-block:clamp(1.5rem,3vw,2.5rem);"))
 
 # ---- entry + key facts (from the live course page) ----
 _facts = [
