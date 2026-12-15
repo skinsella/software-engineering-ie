@@ -36,7 +36,7 @@ S.assemble(103, "Apply", "apply", [apply_hero, apply_how, apply_facts, apply_cta
 
 # ============================== COURSE (104) ==============================
 # Content sourced from the live UL/ISE course page (/what-you-need-to-know/).
-course_hero = S.hero("The Course","Four years. Five paid residencies. An integrated MSc.",
+course_hero = S.hero("Course","Four years. Five paid residencies. An integrated MSc.",
   "ISE is a computer science degree where you learn by doing. You graduate with an integrated BSc and MSc, with the option to exit after three years with a BSc (Hons).",
   S.BTN_APPLY + ' ' + CALL, max_title="22ch")
 

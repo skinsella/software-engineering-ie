@@ -7,7 +7,7 @@ BTN_PARTNER = '<a class="ise-btn ise-btn--primary" href="/become-a-partner">Beco
 BTN_CALL    = '<a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="https://outlook.office365.com/owa/calendar/ISERPCallBookingPage@ulcampus.onmicrosoft.com/bookings/" target="_blank" rel="noopener">Book a call</a>'
 
 hero = S.hero(
-  "The Companies",
+  "Companies",
   "Work with ambitious engineers, early",
   "Residencies place ISE students inside your engineering team as paid contributors for three to six months at a time, real work, real impact, with academic mentoring alongside.",
   BTN_PARTNER + ' ' + BTN_CALL,
@@ -77,4 +77,4 @@ cta = section(S.cta("Become a residency partner",
   "Tell us about your engineering team and we'll find the right residency fit.",
   '<a class="ise-btn ise-btn--on-dark" href="https://outlook.office365.com/owa/calendar/ISERPCallBookingPage@ulcampus.onmicrosoft.com/bookings/" target="_blank" rel="noopener">Book a call with our team</a>'))
 
-S.assemble(102, "The Companies", "companies", [hero, wall, what, why, voices, cta], menu_order=2)
+S.assemble(102, "Companies", "companies", [hero, wall, what, why, voices, cta], menu_order=2)

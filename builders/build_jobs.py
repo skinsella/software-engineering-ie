@@ -41,7 +41,7 @@ S.assemble(115, "Post a job", "post-a-job", [post_hero, submit, register_band, r
 print("built /jobs (board) + /post-a-job (submit + register), shortcode-driven")
 
 # ---------------- Student portal pages ----------------
-join_hero = S.hero("For students", "Join the ISE student portal",
+join_hero = S.hero("Students", "Join the ISE student portal",
   "Create your student account to browse residency placements and build your profile.",
   '<a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="/jobs">View the board</a>', max_title="18ch")
 join = section_of(shortcode_widget("[ise_student_register]"))

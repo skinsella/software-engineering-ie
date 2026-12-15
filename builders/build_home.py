@@ -30,10 +30,10 @@ nav = '''
 <div class="ise-container" style="display:flex;align-items:center;justify-content:space-between;padding-block:1.15rem;gap:1rem;flex-wrap:wrap;">
   <a href="/" style="display:inline-flex;align-items:center;"><img src="/wp-content/themes/hello-elementor-child/assets/ise-ul-logo.png" alt="Immersive Software Engineering · University of Limerick" style="height:40px;width:auto;"></a>
   <nav style="display:flex;gap:1.6rem;align-items:center;font-weight:500;flex-wrap:wrap;">
-    <a href="#course" style="text-decoration:none;">The Course</a>
-    <a href="/students" style="text-decoration:none;">For Students</a>
-    <a href="/companies" style="text-decoration:none;">For Companies</a>
-    <a href="/schools" style="text-decoration:none;">For Schools</a>
+    <a href="#course" style="text-decoration:none;">Course</a>
+    <a href="/students" style="text-decoration:none;">Students</a>
+    <a href="/companies" style="text-decoration:none;">Companies</a>
+    <a href="/schools" style="text-decoration:none;">Schools</a>
     <a href="/about" style="text-decoration:none;">About</a>
     <a class="ise-btn ise-btn--primary" href="https://www.ul.ie/study/undergraduate/immersive-software-engineering-bsc-or-msc" target="_blank" rel="noopener" style="padding:.55rem 1.05rem;background:var(--ul-green-modern);color:#04231a;">Apply · LM173</a>
   </nav>
@@ -66,7 +66,7 @@ prop = '''
 students = f'''
 <div class="ise-container">
   <div style="max-width:54ch;margin-bottom:2.5rem;">
-    <p class="ise-eyebrow">The Students</p>
+    <p class="ise-eyebrow">Students</p>
     <h2>A small, highly selective cohort</h2>
     <p class="ise-lead">ISE admits a small group each year, chosen for how they actually think and build. Students join partner engineering teams as paid contributors from early in the programme.</p>
   </div>
@@ -82,7 +82,7 @@ students = f'''
 companies = f'''
 <div class="ise-container">
   <div style="max-width:58ch;margin-bottom:2.5rem;">
-    <p class="ise-eyebrow" style="color:#8fe3b0;">The Companies</p>
+    <p class="ise-eyebrow" style="color:#8fe3b0;">Companies</p>
     <h2 style="color:#fff;">You will work inside real engineering teams</h2>
     <p style="color:#d7e8df;font-size:var(--fs-lead);">Residencies are not shadowing. Students join leading engineering teams as paid contributors, from global platforms to Ireland's fastest-growing startups in fintech, medtech, robotics and quantum.</p>
   </div>
@@ -147,7 +147,7 @@ two_paths = '''
       <div class="row"><a class="ise-btn ise-btn--on-dark" href="/companies">How residencies work →</a><a href="/become-a-partner" style="color:#8fe3b0;font-weight:600;">or become a partner</a></div>
     </div>
   </div>
-  <p style="margin-top:1.75rem;text-align:center;color:var(--ink-70);">Teacher or guidance counsellor? <a href="/schools" style="color:var(--ul-green);font-weight:600;">For schools →</a></p>
+  <p style="margin-top:1.75rem;text-align:center;color:var(--ink-70);">Teacher or guidance counsellor? <a href="/schools" style="color:var(--ul-green);font-weight:600;">Schools →</a></p>
 </div>'''
 
 sections = [

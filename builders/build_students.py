@@ -4,7 +4,7 @@ import shared as S
 from elementor_lib import section
 
 hero = S.hero(
-  "The Students",
+  "Students",
   "Chosen for how they build",
   "ISE takes a small, highly selective intake each year, chosen for genuine ability, and teaches them to build through studios and paid residencies from early in the programme.",
   S.BTN_APPLY + ' <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="https://outlook.office365.com/owa/calendar/ISERPCallBookingPage@ulcampus.onmicrosoft.com/bookings/" target="_blank" rel="noopener">Book a call</a>',
@@ -73,4 +73,4 @@ cohort = S.portrait_cards("Meet the cohort", "Real students, real projects",
 
 stories = S.testimonials("Student stories", "Real projects, in their words", klass="")
 
-S.assemble(101, "The Students", "students", [hero, selective, cohort, learn, partners_say, stories, where, cta], menu_order=1)
+S.assemble(101, "Students", "students", [hero, selective, cohort, learn, partners_say, stories, where, cta], menu_order=1)

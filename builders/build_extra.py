@@ -45,7 +45,7 @@ S.assemble(110,"EDI Scholarships","edi-scholarships",[edi_hero,edi_body,edi_cta]
 # ===================== SCHOOLS (111) =====================
 # Content from software-engineering.ie/schools/ (schools and outreach programme).
 _SCH_BOOK = 'mailto:ISE@ul.ie?subject=Schools%20outreach%20enquiry'
-sch_hero=S.hero("For Schools","Schools and outreach",
+sch_hero=S.hero("Schools","Schools and outreach",
   "We run talks, workshops and activities for second-level students, teachers and guidance counsellors, giving students a real sense of what a career in software engineering looks like and how ISE gets them there.",
   f'<a class="ise-btn ise-btn--primary" href="{_SCH_BOOK}">Book an outreach activity</a> <a class="ise-btn ise-btn--ghost ise-btn--on-dark" href="/course">Course details</a>',
   max_title="18ch")
@@ -97,7 +97,7 @@ sch_visit=sec('''
 sch_cta=section(S.cta("Invite ISE to your school","Arrange a talk, an online session or a studio visit for your students.",
   f'<a class="ise-btn ise-btn--on-dark" href="{_SCH_BOOK}">Book an outreach activity</a>'))
 
-S.assemble(111,"For Schools","schools",
+S.assemble(111,"Schools","schools",
   [sch_hero,sch_intro,sch_ways,sch_who,sch_booking,sch_form,sch_visit,sch_cta],menu_order=12)
 
 # ===================== BECOME A PARTNER (112) =====================

@@ -9,14 +9,14 @@
     },
     {
       "id": 101,
-      "title": "The Students",
+      "title": "Students",
       "slug": "students",
       "file": "students.json",
       "front_page": false
     },
     {
       "id": 102,
-      "title": "The Companies",
+      "title": "Companies",
       "slug": "companies",
       "file": "companies.json",
       "front_page": false
@@ -79,7 +79,7 @@
     },
     {
       "id": 111,
-      "title": "For Schools",
+      "title": "Schools",
       "slug": "schools",
       "file": "schools.json",
       "front_page": false
