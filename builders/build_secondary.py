@@ -86,7 +86,7 @@ course_struct = sec(f'''
 _curr = [
   ("Year 1","BSc, LM173",[
     ("Semester 1",["CS4421 Problem Solving with Computers","CS4431 Effectively Building Software with Others"]),
-    ("Semester 2",["CS4422 Data Centric Computing","CS4431 Computation and Architecture Part 1"]),
+    ("Semester 2",["CS4422 Data Centric Computing","CS4442 Computation and Architecture Part 1"]),
     ("Semester 3",["CS4443 Computation and Architecture Part 2","CS4453 Residency 1: Software Systems / Dev Part 1"]),
   ]),
   ("Year 2","BSc, LM173",[
